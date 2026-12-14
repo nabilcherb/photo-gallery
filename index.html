@@ -3,35 +3,76 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Interactive Photo Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Photo Gallery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Interactive Photo Gallery</h1>
+    <h1>My Accessible Photo Gallery</h1>
 
     <div id="image">
         Hover over an image below to display here.
     </div>
 
     <div class="gallery">
-        <img src="https://picsum.photos/id/10/400/300"
-             alt="Beautiful forest"
-             onmouseover="upDate(this)"
-             onmouseleave="undo()">
 
-        <img src="https://picsum.photos/id/11/400/300"
-             alt="Beautiful landscape"
-             onmouseover="upDate(this)"
-             onmouseleave="undo()">
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/10/600/400"
+                 alt="Beautiful green forest">
+            <figcaption>Forest</figcaption>
+        </figure>
 
-        <img src="https://picsum.photos/id/12/400/300"
-             alt="Beautiful nature"
-             onmouseover="upDate(this)"
-             onmouseleave="undo()">
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/11/600/400"
+                 alt="Beautiful nature landscape">
+            <figcaption>Nature</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/12/600/400"
+                 alt="Mountain scenery">
+            <figcaption>Mountains</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/13/600/400"
+                 alt="Beautiful ocean view">
+            <figcaption>Ocean</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/14/600/400"
+                 alt="Green forest trees">
+            <figcaption>Trees</figcaption>
+        </figure>
+
+        <figure onmouseover="upDate(this.querySelector('img'))"
+                onmouseleave="undo()"
+                onfocus="upDate(this.querySelector('img'))"
+                onblur="undo()">
+            <img src="https://picsum.photos/id/15/600/400"
+                 alt="Natural landscape">
+            <figcaption>Landscape</figcaption>
+        </figure>
+
     </div>
 
     <script src="script.js"></script>
-
 </body>
 </html>
